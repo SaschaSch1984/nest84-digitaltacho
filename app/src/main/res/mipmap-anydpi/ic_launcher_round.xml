@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Badge shadow -->
+    <path
+        android:fillAlpha="0.48"
+        android:fillColor="#000000"
+        android:pathData="M54,10 L84,25 L92,54 L84,83 L54,98 L24,83 L16,54 L24,25 Z" />
+
+    <!-- Main badge -->
+    <path
+        android:fillColor="#090B0F"
+        android:pathData="M54,8 L86,24 L94,54 L86,84 L54,100 L22,84 L14,54 L22,24 Z"
+        android:strokeColor="#FFC107"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+
+    <path
+        android:fillAlpha="0.13"
+        android:fillColor="#FFC107"
+        android:pathData="M54,15 L80,29 L86,54 L80,78 L54,92 L28,78 L22,54 L28,29 Z" />
+
+    <!-- Speed arc -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M29,66 C31,46 44,34 54,34 C68,34 79,47 79,66"
+        android:strokeColor="#FFC107"
+        android:strokeLineCap="round"
+        android:strokeWidth="4" />
+
+    <!-- Gauge ticks -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,62 L29,60 M39,48 L35,44 M54,40 L54,34 M69,48 L73,44 M74,62 L79,60"
+        android:strokeColor="#F8F8F8"
+        android:strokeLineCap="round"
+        android:strokeWidth="2" />
+
+    <!-- Needle -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,66 L74,43"
+        android:strokeColor="#E53935"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.5" />
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M49,66 A5,5 0,1 0,59 66 A5,5 0,1 0,49 66" />
+
+    <!-- Road / cockpit lines -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M43,83 C45,72 48,61 54,49 M65,83 C63,72 60,61 54,49"
+        android:strokeColor="#F8F8F8"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M53,78 L55,71 M53,66 L55,59"
+        android:strokeColor="#FFC107"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.8" />
+
+    <!-- Small moped nod -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M32,75 A4,4 0,1 0,40 75 A4,4 0,1 0,32 75 M49,75 A4,4 0,1 0,57 75 A4,4 0,1 0,49 75"
+        android:strokeColor="#F8F8F8"
+        android:strokeWidth="1.8" />
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M36,75 L43,67 L51,75 M43,67 L49,67 M49,67 L54,62"
+        android:strokeColor="#FFC107"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2" />
+
+    <!-- Status dots -->
+    <path
+        android:fillColor="#66CC33"
+        android:pathData="M67,75 A3,3 0,1 0,73 75 A3,3 0,1 0,67 75" />
+    <path
+        android:fillColor="#66CC33"
+        android:pathData="M76,75 A3,3 0,1 0,82 75 A3,3 0,1 0,76 75" />
+</vector>
