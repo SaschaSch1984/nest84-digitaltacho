@@ -21,7 +21,10 @@ jobs:
           echo "$JAVA_HOME_21_X64/bin" >> "$GITHUB_PATH"
       - name: Verify wrapper
         run: echo "76805e32c009c0cf0dd5d206bddc9fb22ea42e84db904b764f3047de095493f3  gradle/wrapper/gradle-wrapper.jar" | sha256sum -c -
-      - name: Install Android SDK
-        run: sdkmanager "platforms;android-36.1" "build-tools;36.0.0"
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407
+        with:
+          cmdline-tools-version: "15859902"
+          packages: "platform-tools platforms;android-36.1 build-tools;36.0.0"
       - name: Unit tests, lint and debug build
         run: ./gradlew --no-daemon --no-configuration-cache testDebugUnitTest lintDebug assembleDebug
